@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-Develop a restaurant page, ensuring it is user-friendly and visually appealing.
+<<<<<<< HEAD Develop a restaurant page, ensuring it is user-friendly and visually appealing.
 
 #### Mobile Interface
 
